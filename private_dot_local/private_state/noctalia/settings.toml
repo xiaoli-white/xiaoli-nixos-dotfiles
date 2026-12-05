@@ -54,7 +54,8 @@ widget_order = [
     "lockscreen-widget-0000000000000002",
     "lockscreen-login-box@WL-1",
     "lockscreen-login-box@DP-1",
-    "lockscreen-login-box@Virtual-1"
+    "lockscreen-login-box@Virtual-1",
+    "lockscreen-login-box@eDP-2"
 ]
 
     [lockscreen_widgets.grid]
@@ -178,11 +179,40 @@ widget_order = [
         show_unlock_hint = true
         show_weather = true
 
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-2"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 853.0
+    cy = 944.74249267578125
+    output = "eDP-2"
+    placement_height = 1066.0
+    placement_width = 1706.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-2".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
     box_height = 176.0
     box_width = 352.0
     cx = 853.5
-    cy = 405.5
+    cy = 405.49993896484375
     output = "eDP-1"
     placement_height = 1066.0
     placement_width = 1706.0
@@ -213,10 +243,18 @@ lock_keys = false
 media = false
 
 [plugins]
-enabled = [ "noctalia/umbriel-companion", "8bury/lid-guard", "elijaharch/wl-screen-mirror" ]
+enabled = [
+    "noctalia/umbriel-companion",
+    "8bury/lid-guard",
+    "elijaharch/wl-screen-mirror",
+    "thaer99ob/default-apps",
+    "noctalia/screen_recorder",
+    "prponkshe/umbriel-displays"
+]
 
 [shell]
 avatar_path = "/home/xiaoli/Pictures/xiaoli-icon.jpg"
+corner_radius_scale = 0.55000000819563866
 
     [shell.launcher]
     pinned = [ "wechat", "linuxqq-wayland-fix" ]
@@ -234,10 +272,11 @@ community_palette = "Oxocarbon"
 mode = "dark"
 shell_mode = "dark"
 source = "wallpaper"
-wallpaper_scheme = "m3-content"
+wallpaper_scheme = "m3-fruit-salad"
 
     [theme.templates]
-    builtin_ids = [ "umbriel" ]
+    builtin_ids = [ "gtk3", "gtk4", "kitty", "qt", "umbriel" ]
+    community_ids = [ "neovim", "fcitx5" ]
 
 [wallpaper]
 directory = "/home/xiaoli/Pictures/Wallpapers"
@@ -252,6 +291,9 @@ directory = "/home/xiaoli/Pictures/Wallpapers"
     path = "/home/xiaoli/Pictures/Wallpapers/wallhaven-d88d53.png"
 
     [wallpaper.monitors.eDP-1]
+    path = "/home/xiaoli/Pictures/Wallpapers/wall_1772530587.png"
+
+    [wallpaper.monitors.eDP-2]
     path = "/home/xiaoli/Pictures/Wallpapers/wall_1772530587.png"
 
 [widget.bar]
