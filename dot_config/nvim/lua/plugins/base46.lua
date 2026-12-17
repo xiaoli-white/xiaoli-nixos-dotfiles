@@ -1,9 +1,5 @@
 return {
-    {
-        "AvengeMedia/base46",
-        config = function()
-            require("base46").setup()
-            vim.cmd.colorscheme("dms")
-        end,
-    },
+    "duxlabs-dev/base46",
+    lazy = true,
+    opts = {},
 }
