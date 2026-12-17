@@ -19,7 +19,7 @@ return {
                 provider = "openai_fim_compatible",
                 provider_options = {
                     openai_fim_compatible = {
-                        api_key = "NVIM_MINUET_DEEPSEEK_API_KEY",
+                        api_key = "MINUET_DEEPSEEK_API_KEY",
                         name = "deepseek",
                         optional = {
                             max_tokens = 256,
