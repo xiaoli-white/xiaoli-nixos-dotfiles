@@ -26,6 +26,7 @@ text/x-cmake=org.neovim.nvim.desktop
 x-scheme-handler/tg=org.telegram.desktop._d76990b5549b93d5e8ed16e265aab11c.desktop
 x-scheme-handler/tonsite=org.telegram.desktop._d76990b5549b93d5e8ed16e265aab11c.desktop
 x-scheme-handler/ton=org.telegram.desktop._d76990b5549b93d5e8ed16e265aab11c.desktop
+application/vnd.appimage=com.github.AppManager.desktop
 
 [Added Associations]
 application/x-zerosize=nvim.desktop;neovim.desktop;org.neovim.nvim.desktop;
@@ -43,3 +44,4 @@ text/x-cmake=org.neovim.nvim.desktop;
 x-scheme-handler/tg=org.telegram.desktop._d76990b5549b93d5e8ed16e265aab11c.desktop;
 x-scheme-handler/tonsite=org.telegram.desktop._d76990b5549b93d5e8ed16e265aab11c.desktop;
 x-scheme-handler/ton=org.telegram.desktop._d76990b5549b93d5e8ed16e265aab11c.desktop;
+application/vnd.appimage=com.github.AppManager.desktop;nautilus-autorun-software.desktop;run-appimage.desktop;
